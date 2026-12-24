@@ -1,0 +1,13 @@
+* { box-sizing: border-box; }
+body { margin: 0; font-family: system-ui, sans-serif; color: #17263c; background: #eef2f7; }
+.page { min-height: 100vh; display: flex; align-items: center; justify-content: center; padding: 24px; }
+.login-card { width: 100%; max-width: 420px; background: white; padding: 32px; border-radius: 14px; box-shadow: 0 10px 28px #17263c16; }
+h1 { margin: 0 0 24px; }
+.login-card label:not(.terms) { display: block; margin: 16px 0 6px; font-weight: 600; }
+.login-card input:not([type="checkbox"]) { width: 100%; padding: 12px; border: 1px solid #a6b5c8; border-radius: 7px; font: inherit; }
+.login-card input:focus-visible, .login-card button:focus-visible, a:focus-visible { outline: 3px solid #84b6ff; outline-offset: 2px; }
+.terms { display: flex; gap: 8px; align-items: center; margin: 20px 0; font-size: 0.92rem; }
+button { width: 100%; padding: 12px; background: #245cb5; color: white; border: 0; border-radius: 7px; font: inherit; font-weight: 600; cursor: pointer; }
+button:disabled { background: #a6b5c8; cursor: not-allowed; }
+.error { color: #b91c1c; font-size: 0.89rem; margin: 6px 0 0; }
+a { color: #245cb5; }
